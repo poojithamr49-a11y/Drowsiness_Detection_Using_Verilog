@@ -1,13 +1,13 @@
 
-# 🚗 Driver Drowsiness Detection System using Verilog HDL
+# Driver Drowsiness Detection System using Verilog HDL
 
-## 📌 Project Overview
+##  Project Overview
 
 The **Driver Drowsiness Detection System** is a digital design project implemented using Verilog HDL. It monitors eye closure duration using a timer and a Finite State Machine (FSM) to detect potential driver drowsiness and generate an alert signal.
 
 The project focuses on modular RTL design and functional verification using Vivado simulation.
 
-## ✨ Features
+## Features
 
 - Eye closure duration monitoring
 - Timer-based blink detection
@@ -16,14 +16,14 @@ The project focuses on modular RTL design and functional verification using Viva
 - Alert signal generation
 - Functional verification using testbench simulation
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HDL:** Verilog
 - **Design Tool:** Xilinx Vivado
 - **Verification:** Behavioral Simulation
 - **Hardware Target:** FPGA
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Driver-Drowsiness-Detection/
@@ -35,7 +35,7 @@ Driver-Drowsiness-Detection/
 └── README.md
 ```
 
-## ⚙️ Module Description
+##  Module Description
 
 | File | Description |
 |---|---|
@@ -44,7 +44,7 @@ Driver-Drowsiness-Detection/
 | `top_module.v` | Integrates the timer and FSM modules. |
 | `tb_top_module.v` | Testbench for verifying the system functionality. |
 
-## 🔄 Working Principle
+##  Working Principle
 
 1. The system receives an eye closure input.
 2. The blink timer measures the duration of eye closure.
@@ -52,7 +52,7 @@ Driver-Drowsiness-Detection/
 4. If the eye closure exceeds the defined threshold, drowsiness is detected.
 5. An alert signal is generated to indicate the detected condition.
 
-## ▶️ Simulation
+##  Simulation
 
 The project can be simulated using Xilinx Vivado.
 
@@ -62,21 +62,21 @@ The project can be simulated using Xilinx Vivado.
 4. Run Behavioral Simulation.
 5. Observe the waveform to verify the timer, FSM states, and alert output.
 
-## 📊 Expected Result
+##  Expected Result
 
 The system distinguishes between normal eye blinking and prolonged eye closure based on the configured timer threshold.
 
 - **Normal eye closure:** No drowsiness alert.
 - **Prolonged eye closure:** Drowsiness alert activated.
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - Real-time eye detection using a camera.
 - Integration with AI-based drowsiness detection.
 - FPGA hardware implementation with LED or buzzer alert.
 - Automotive safety system integration.
 
-## 👩‍💻 Author
+##  Author
 
 **Poojitha MR**
 
